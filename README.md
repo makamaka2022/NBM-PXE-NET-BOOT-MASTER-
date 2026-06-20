@@ -4,7 +4,7 @@ Install various system ISO files via PXE boot.
 
 No authorization required, completely free of charge.
 
-The software is still under development: currently only supports installation of Linux ISOs under UEFI mode.
+The software is still under development: currently supports installation of Linux ISOs under UEFI mode, and Linux diskless boot via QCOW2 images.
 
 Systems verified and testable for installation so far:
 
@@ -19,9 +19,9 @@ Testers and bug reports are welcome.
 
 The demonstration video uses virtual machines; boot speeds perform better on physical hardware.
 
-演示视频：[Bilibili](https://www.bilibili.com/video/BV1YgJs63Ekb/?vd_source=abe3a5669e6ce80bbc84341c8c30f51a)
+演示视频：[Bilibili](https://www.bilibili.com/video/BV1ESjH6TESg)
 
 Planned upcoming features:
 
 1. Support booting Windows ISO images
-2. Enable boot for Linux and Windows QCOW2 disk images to achieve diskless system deployment
+2. Enable boot for Windows QCOW2 disk images to achieve diskless system deployment
