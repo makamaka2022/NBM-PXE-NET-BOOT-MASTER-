@@ -2,7 +2,7 @@
 
 ## 简体中文说明
 
-NBM PXE Net Boot 是一个用于无盘启动（网络启动 / PXE）的工具与解决方案，支持 Windows 与 Linux 客户端通过网络启动并加载磁盘镜像进行运行。该项目旨在提供轻量、兼容多种镜像格式的无盘启动平台，适用于教室机房、云桌面、虚拟化测试环境等场景。
+NBM PXE Net Boot 是一个用于无盘启动（网络启动 / PXE）的工具与解决方案，支持 Windows 与 Linux 客户端通过网络启动并加载磁盘镜像进行运行。该项目旨在提供灵活、易用的无盘部署方案，适用于教学、实验室、运维与批量部署场景。
 
 主要功能：
 
@@ -36,35 +36,35 @@ NBM PXE Net Boot 是一个用于无盘启动（网络启动 / PXE）的工具与
 
 许可证与贡献：
 
-- 本仓库中的代码、脚本与配置文件请参见仓库根目录的 LICENSE 文件（如果没有，请补充合适的开源许可证，例如 MIT、Apache-2.0 等）。欢迎提交 Issues 与 Pull Requests 提交改进与修复。
+- 本仓库中的代码、脚本与配置文件请参见仓库根目录的 LICENSE 文件（如果没有，请补充合适的开源许可证，例如 MIT、Apache-2.0 等）。欢迎提交 Issues 与 Pull Requests 以贡献改进。
 
 
 ---
 
 ## English (README)
 
-NBM PXE Net Boot is a PXE-based network boot solution designed to boot Windows and Linux clients over the network using disk images. It's aimed at lightweight, flexible diskless deployments for environments such as classrooms, cloud desktops, and virtualization testbeds.
+NBM PXE Net Boot is a PXE-based network boot solution for diskless booting that allows Windows and Linux clients to boot over the network and run from disk images. The project aims to provide a flexible and easy-to-use diskless deployment solution suitable for classrooms, labs, IT operations, and bulk provisioning.
 
 Features:
 
-- Support for diskless booting of Windows systems (PE or full system images).
-- Support for diskless booting of Linux distributions.
-- Compatibility with popular disk image formats: qcow2, vmdk, vhd / vhdx.
-- Can export images via iSCSI, NBD, or custom network block device backends (depending on configuration).
-- Provides PXE boot configuration, TFTP/HTTP image distribution, and deployment scripts (see repo for specifics).
+- Support for diskless booting of Windows systems (Windows PE or full system images).
+- Support for diskless booting of various Linux distributions.
+- Compatibility with common virtual disk image formats: qcow2, vmdk, vhd, and vhdx.
+- Ability to export images as block devices via iSCSI, NBD, or custom network block device backends (depending on configuration and setup).
+- Includes PXE boot configuration examples, and scripts for distributing images over TFTP/HTTP/FTP and automating deployments (see repository for exact scripts and options).
 
-Requirements (example — check project scripts and docs for exact requirements):
+Requirements (examples — check project scripts and documentation for exact requirements):
 
-- One or more servers to host images and boot services (Linux server recommended).
-- A network environment with DHCP or the ability to set static boot options on the router.
-- Clients with PXE/network boot support (BIOS/UEFI).
+- One or more servers to host images and boot services (a Linux server environment is recommended).
+- A network environment with DHCP or the ability to set static network boot options on the router.
+- Clients with PXE/network boot support (BIOS or UEFI with PXE support).
 
-Quick start (example — consult repo scripts and configuration for details):
+Quick start (example — consult repository scripts and configuration for details):
 
-1. Prepare disk image files on the server (qcow2/vmdk/vhd).
+1. Prepare disk image files on the server (qcow2, vmdk, or vhd).
 2. Configure DHCP and TFTP/HTTP services to point to the boot files provided by this project.
-3. Configure iSCSI/NBD exports if you plan to export the disk image as a block device, or prepare a network-bootable image.
-4. Start the client and boot from network (PXE); verify the image loads and runs correctly.
+3. Configure iSCSI/NBD exports if you plan to expose the disk image as a remote block device, or prepare a network-bootable image.
+4. Boot the client via network (PXE) and verify the image loads and runs correctly.
 
 Demo videos:
 
@@ -77,7 +77,4 @@ Join the QQ group for updates and support:
 
 License & Contributing:
 
-- See LICENSE in the repository root for the project's license. If none is present, consider adding a suitable open-source license (MIT, Apache-2.0, etc.). Contributions via Issues and Pull Requests are welcome.
-
-
-
+- See the LICENSE file at the repository root for the project's license. If no license is present, consider adding a suitable open-source license (for example, MIT or Apache-2.0). Contributions via Issues and Pull Requests are welcome — please follow any contribution guidelines in the repo.
